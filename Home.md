@@ -11,3 +11,6 @@ To solve these problems we developed an automated turn signal for cyclists. The 
 When the cyclist presses the left or right button on the box mounted on the handle bars, the turn signal on the back rotates in the specified direction mimicking the action of sticking out your arm.
 
 But in this case the 'arm' allows the cyclist to keep both hands on the handlebars and the neon coating makes it easier for cars to detect. Once the directional button is pressed, the 'arm' remains pointing in the specified direction for 5 seconds then returns to the middle (or straight) position until the next direction is specified.
+
+## Contents
+* [Project Plan](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Project-Plan)
