@@ -16,4 +16,4 @@ But in this case the 'arm' allows the cyclist to keep both hands on the handleba
 * [Project Plan](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Project-Plan)
 * [Project Description](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Project-Description)
 * [Code Architecture](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Code-Architecture)
-* [Video Demo](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Video-Demo)
+* [Final Project Demo](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Final-Project-Demo)
