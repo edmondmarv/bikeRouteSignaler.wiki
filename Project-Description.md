@@ -26,21 +26,63 @@ In terms of communicating between the two devices, the idea is for the handlebar
 
 ## Technical Implementation
 
+For this lab we used two raspberry pis, one touch sensor, one servo, one motor and one batter pack. Both Pi’s were plugged into outlets. 
+
+In the cardboard box mounted on the handlebars, the first Pi was connected to the touch sensor (8 and 12). When touched, the copper touchpads on the outside of the cardboard dox send a signal to MQTT. 
+
+The second Pi in the pouch in the back of the vest reads the message from MQTT and causes the servo / motor to rotate. 
+
+
 Click [here](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Code-Architecture) for code scripts.
 
 ## Changes From the First Iteration
 
-- In the first version we used a fabric vest. For the final we got the actual reflective vest which made the device much more realistic. However, even using the fabric vest made us think about how we would need to attach and hide different pieces of the device on the vest. 
+- In the first iteration we used a fabric vest. For the final we got the actual reflective vest which made the device much more realistic. However, even using the fabric vest made us think about how we would need to attach and hide different pieces of the device on the vest. 
 - While we were prototyping we were debating between using red and green buttons as opposed to the touch sensors. We decided to use the touch sensor because: 
 1. It requires a lighter touch which we think is a benefit so the person can keep both hands on the handlebars more easily
 2. We could make the size of the touchpad much larger than the size of the button which for the same reason, ease of use, we thought was important
-3. We did not want to associate red and green with left and right, we thought that would be confusing for the user, and 4) the touch sensor fit better in the box. 
-- In the first iteration the remote control box with the buttons and 'gps' mounted on the handlebars was much bigger - too big. In the next version we made the device as small as possible (given all of the sensors and wires and pi hiding inside).
+3. We did not want to associate red and green with left and right, we thought that would be confusing for the user, and 4) the touch sensor fit better in the box.
+4. The touch sensor fit better in the box.
+
+- In the first iteration the ‘arm’ stayed in the direction the user pressed until another direction was selected. In this first version we considered adding a ‘straight ahead’ button. In the second version we added a command telling the ‘arm’ to return to center after five seconds. This way even if the rider forgot to press the ‘straight button’ it would return to straight after the turn so as not to confuse drivers or riders behind them.
+- In the first iteration we used a popsicle stick for the ‘arm’ but found this was too flimsy and hard to see. For the next iteration we wrapped the popsicle stick in neon tape which made it stronger and stand out. 
+.
 
 ## More User Testing and Feedback
 
-Over the last two weeks we tested the device with a handful of people. 
+Over the last two weeks we tested the device with a handful of peopleand received insightful feedback. This feedback came both from the project open house on 12/7 and from demos with other users. Feedback included:
+This is a really good idea for bike safety
+This is something I would buy
+This is great for last minute turns when you don’t have time to put your arm out
+It can be hard to tell what arm signals really mean so this device helps make it clear
+It would be especially great if there was a fail safe so that if I lean to the left or right the ‘arm’ automatically points in the direction I am turning 
+
+In addition to explicit feedback, watching the other people interact with the device was also informative. Two of the biggest challenges we saw consistently were:
+Users didn’t know about the five second delay so they would push the button a lot of times. ALthough this could be fixed with a 
+Because the user can’t see their own back it is hard for them to know for sure the ‘arm’ worked. In the future some way of confirming this on the handlebar device could help. 
+
+
+
+## Final product
+
+Pictures
+
+Videos
+
+
+
+
+
+
+
+
+
 
 ## Reflection
-
 What have you learned or wish you knew at the start of the project?
+
+## What did we learn:
+How to use the servo/motor
+
+
+## What did we wish we knew:
