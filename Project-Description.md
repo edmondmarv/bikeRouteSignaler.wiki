@@ -46,7 +46,15 @@ Click [here](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Code-Architect
 
 - In the first iteration the ‘arm’ stayed in the direction the user pressed until another direction was selected. In this first version we considered adding a ‘straight ahead’ button. In the second version we added a command telling the ‘arm’ to return to center after five seconds. This way even if the rider forgot to press the ‘straight button’ it would return to straight after the turn so as not to confuse drivers or riders behind them.
 - In the first iteration we used a popsicle stick for the ‘arm’ but found this was too flimsy and hard to see. For the next iteration we wrapped the popsicle stick in neon tape which made it stronger and stand out. 
-.
+
+### Media
+
+![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/inside_box.jpg)
+![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/inside_small_gps.jpg)
+![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/inside_pouch.jpg)
+![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/back.jpg)
+
+![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/Video_device_testing.mov)
 
 ## More User Testing and Feedback
 
@@ -61,10 +69,15 @@ In addition to explicit feedback, watching the other people interact with the de
 Users didn’t know about the five second delay so they would push the button a lot of times. ALthough this could be fixed with a 
 Because the user can’t see their own back it is hard for them to know for sure the ‘arm’ worked. In the future some way of confirming this on the handlebar device could help. 
 
+### Media
 
+![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/large_gps.jpg)
+![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/open_house_1.jpg)
+![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/open_house_2.jpg)
 
 ## Final product
 
-Pictures
+### Media
 
-Videos
+![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/small_box_2.jpg)
+
