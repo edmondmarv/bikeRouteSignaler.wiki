@@ -53,7 +53,7 @@ Device sketches:
 A simpler version of the proposed idea (e.g. just the signaling device using the manual buttons or just the GPS/navigation system)
 
 
-## Coding Structure
+## Data Requirements
 
 * Retrieve lat/long coordinates from Google Directions API
 * Pass coordinates to Folium function for route details
