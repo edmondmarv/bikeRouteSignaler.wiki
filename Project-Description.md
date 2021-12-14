@@ -41,7 +41,7 @@ Click [here](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Code-Architect
 - While we were prototyping we were debating between using red and green buttons as opposed to the touch sensors. We decided to use the touch sensor because: 
 1. It requires a lighter touch which we think is a benefit so the person can keep both hands on the handlebars more easily
 2. We could make the size of the touchpad much larger than the size of the button which for the same reason, ease of use, we thought was important
-3. We did not want to associate red and green with left and right, we thought that would be confusing for the user, and 4) the touch sensor fit better in the box.
+3. We did not want to associate red and green with left and right, we thought that would be confusing for the user
 4. The touch sensor fit better in the box.
 
 - In the first iteration the ‘arm’ stayed in the direction the user pressed until another direction was selected. In this first version we considered adding a ‘straight ahead’ button. In the second version we added a command telling the ‘arm’ to return to center after five seconds. This way even if the rider forgot to press the ‘straight button’ it would return to straight after the turn so as not to confuse drivers or riders behind them.
