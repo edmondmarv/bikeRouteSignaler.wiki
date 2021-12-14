@@ -33,7 +33,7 @@ In the cardboard box mounted on the handlebars, the first Pi was connected to th
 The second Pi in the pouch in the back of the vest reads the message from MQTT and causes the servo / motor to rotate. 
 
 
-Click [here](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Code-Architecture) for code scripts.
+Click [here](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Code-Architecture) for the code architecture.
 
 ## Changes From the First Iteration
 
