@@ -1,3 +1,3 @@
 ### PROJECT TEAM: 
-* Marvin Edmond (me378)
-* Rebecca Lassman (rsl252)
+* ### Marvin Edmond (me378)
+* ### Rebecca Lassman (rsl252)
