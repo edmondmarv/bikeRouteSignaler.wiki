@@ -1,6 +1,4 @@
-### Brainstorming: How We Got Here
-
-***
+## Brainstorming: How We Got Here
 
 Through the course of this project we were interested in exploring/creating devices that could better keep cyclists safe while riding on the street. As cyclists we felt like turning was one of the most dangerous aspects of riding on streets with cars so we wanted to address this problem. 
 
@@ -26,15 +24,11 @@ Click [here](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Project-Plan) 
 In terms of communicating between the two devices, the idea is for the handlebar remote to send messages using MQTT and for the back display to read from MQTT and implement the action.
 
 
-### Technical Implementation
-
-***
+## Technical Implementation
 
 Click [here](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Code-Architecture) for code scripts.
 
-### Changes From the First Iteration
-
-***
+## Changes From the First Iteration
 
 - In the first version we used a fabric vest. For the final we got the actual reflective vest which made the device much more realistic. However, even using the fabric vest made us think about how we would need to attach and hide different pieces of the device on the vest. 
 - While we were prototyping we were debating between using red and green buttons as opposed to the touch sensors. We decided to use the touch sensor because: 
@@ -43,14 +37,10 @@ Click [here](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Code-Architect
 3. We did not want to associate red and green with left and right, we thought that would be confusing for the user, and 4) the touch sensor fit better in the box. 
 - In the first iteration the remote control box with the buttons and 'gps' mounted on the handlebars was much bigger - too big. In the next version we made the device as small as possible (given all of the sensors and wires and pi hiding inside).
 
-### More User Testing and Feedback
-
-***
+## More User Testing and Feedback
 
 Over the last two weeks we tested the device with a handful of people. 
 
-### Reflection
-
-***
+## Reflection
 
 What have you learned or wish you knew at the start of the project?
