@@ -26,9 +26,9 @@ In terms of communicating between the two devices, the idea is for the handlebar
 
 ## Technical Implementation
 
-For this lab we used two raspberry pis, one touch sensor, one servo, one motor and one batter pack. Both Pi’s were plugged into outlets. 
+For this lab we used two raspberry pis, one touch sensor, one servo, one motor and one battery pack. Both Pi’s were plugged into outlets. 
 
-In the cardboard box mounted on the handlebars, the first Pi was connected to the touch sensor (8 and 12). When touched, the copper touch pads on the outside of the cardboard dox send a signal to MQTT. 
+In the cardboard box mounted on the handlebars, the first Pi was connected to the touch sensor (8 and 12). When touched, the copper touch pads on the outside of the cardboard box send a signal to MQTT. 
 
 The second Pi in the pouch in the back of the vest reads the message from MQTT and causes the servo / motor to rotate. 
 
