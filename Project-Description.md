@@ -49,11 +49,7 @@ Click [here](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Code-Architect
 
 ### Media
 
-![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/inside_box.jpg)
-![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/inside_small_gps.jpg)
-![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/inside_pouch.jpg)
-![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/back.jpg)
-
+![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/large_gps.jpg)
 ![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/Video_device_testing.mov)
 
 ## More User Testing and Feedback
@@ -71,12 +67,6 @@ In addition to explicit feedback, watching the other people interact with the de
 
 ### Media
 
-![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/large_gps.jpg)
 ![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/open_house_1.jpg)
 ![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/open_house_2.jpg)
-
-## Final product
-
-### Media
-
-[![Video]((http://img.youtube.com/vi/0r2g1dMxVIc/0.jpg))](https://youtu.be/0r2g1dMxVIc)
+[![Video]((http://img.youtube.com/vi/oMXu_EzxBYY/0.jpg))](https://youtu.be/oMXu_EzxBYY)
