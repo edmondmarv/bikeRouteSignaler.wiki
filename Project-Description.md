@@ -70,3 +70,4 @@ In addition to explicit feedback, watching the other people interact with the de
 
 ![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/open_house_1.jpg)
 ![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/open_house_2.jpg)
+[![Video]((http://img.youtube.com/vi/uh163P48Lzg/0.jpg))](https://youtu.be/uh163P48Lzg)
