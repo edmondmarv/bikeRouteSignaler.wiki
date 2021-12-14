@@ -28,7 +28,7 @@ In terms of communicating between the two devices, the idea is for the handlebar
 
 For this lab we used two raspberry pis, one touch sensor, one servo, one motor and one batter pack. Both Pi’s were plugged into outlets. 
 
-In the cardboard box mounted on the handlebars, the first Pi was connected to the touch sensor (8 and 12). When touched, the copper touchpads on the outside of the cardboard dox send a signal to MQTT. 
+In the cardboard box mounted on the handlebars, the first Pi was connected to the touch sensor (8 and 12). When touched, the copper touch pads on the outside of the cardboard dox send a signal to MQTT. 
 
 The second Pi in the pouch in the back of the vest reads the message from MQTT and causes the servo / motor to rotate. 
 
@@ -58,16 +58,16 @@ Click [here](https://github.com/edmondmarv/bikeRouteSignaler/wiki/Code-Architect
 
 ## More User Testing and Feedback
 
-Over the last two weeks we tested the device with a handful of peopleand received insightful feedback. This feedback came both from the project open house on 12/7 and from demos with other users. Feedback included:
-This is a really good idea for bike safety
-This is something I would buy
-This is great for last minute turns when you don’t have time to put your arm out
-It can be hard to tell what arm signals really mean so this device helps make it clear
-It would be especially great if there was a fail safe so that if I lean to the left or right the ‘arm’ automatically points in the direction I am turning 
+Over the last two weeks we tested the device with a handful of people and received insightful feedback. This feedback came both from the project open house on 12/7 and from demos with other users. Feedback included:
+* This is a really good idea for bike safety
+* This is something I would buy
+* This is great for last minute turns when you don’t have time to put your arm out
+* It can be hard to tell what arm signals really mean so this device helps make it clear
+* It would be especially great if there was a fail safe so that if I lean to the left or right the ‘arm’ automatically points in the direction I am turning 
 
 In addition to explicit feedback, watching the other people interact with the device was also informative. Two of the biggest challenges we saw consistently were:
-Users didn’t know about the five second delay so they would push the button a lot of times. ALthough this could be fixed with a 
-Because the user can’t see their own back it is hard for them to know for sure the ‘arm’ worked. In the future some way of confirming this on the handlebar device could help. 
+1. Users didn’t know about the five second delay so they would push the button a lot of times. 
+2. Because the user can’t see their own back it is hard for them to know for sure the ‘arm’ worked. In the future some way of confirming this on the handlebar device could help. 
 
 ### Media
 
@@ -79,5 +79,4 @@ Because the user can’t see their own back it is hard for them to know for sure
 
 ### Media
 
-![](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/small_box_2.jpg)
-
+[![Video]((http://img.youtube.com/vi/0r2g1dMxVIc/0.jpg))](https://youtu.be/0r2g1dMxVIc)
