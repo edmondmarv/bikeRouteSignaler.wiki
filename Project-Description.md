@@ -68,21 +68,3 @@ Because the user can’t see their own back it is hard for them to know for sure
 Pictures
 
 Videos
-
-
-
-
-
-
-
-
-
-
-## Reflection
-What have you learned or wish you knew at the start of the project?
-
-## What did we learn:
-How to use the servo/motor
-
-
-## What did we wish we knew:
