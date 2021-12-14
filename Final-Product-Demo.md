@@ -2,7 +2,7 @@
 
 ### Video
 
-[![Video](http://img.youtube.com/vi/0r2g1dMxVIc/0.jpg)](https://youtu.be/0r2g1dMxVIc)
+[![Video](https://github.com/edmondmarv/bikeRouteSignaler/blob/main/vid_prev_c.png)](https://youtu.be/0r2g1dMxVIc)
 
 ### Pictures
 
